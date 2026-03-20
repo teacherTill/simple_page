@@ -38,3 +38,24 @@
   max-width: 1056px;
   width: 100%;
 }
+
+@media (max-width: 680px) {
+  .container {
+    height: auto;
+  }
+}
+
+@media (max-width: 308px) {
+  li p {
+    display: none;
+  }
+  .sidebar li {
+    max-width: 30px;
+    padding: 20px;
+  }
+  .sidebar .nav-item {
+    background-image: url('/arrow_forward_ios_24dp_BB271A_FILL0_wght400_GRAD0_opsz24.svg');
+    background-repeat: no-repeat;
+    background-position: center;
+  }
+}
